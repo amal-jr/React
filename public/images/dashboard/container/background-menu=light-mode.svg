@@ -1,0 +1,34 @@
+<svg width="280" height="698" viewBox="0 0 280 698" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1253_47738)">
+<rect width="280" height="698" fill="url(#paint0_linear_1253_47738)"/>
+<path d="M131.005 357.159C56.0101 548.318 -20.0002 842.5 226.5 860C326.975 860 384 440.304 384 339.258C384 238.211 465.5 -144.5 1.49976 -51.0003C126 18.4998 206 166 131.005 357.159Z" fill="#64129C" fill-opacity="0.16"/>
+<circle cx="43" cy="43" r="43" transform="matrix(-1 0 0 1 329 596)" fill="white" fill-opacity="0.06"/>
+<circle cx="15" cy="15" r="15" transform="matrix(-1 0 0 1 295 583)" fill="white" fill-opacity="0.06"/>
+<circle cx="3.5" cy="3.5" r="3.5" transform="matrix(-1 0 0 1 249 600)" fill="white" fill-opacity="0.06"/>
+<circle cx="3.5" cy="3.5" r="3.5" transform="matrix(-1 0 0 1 74 636)" fill="white" fill-opacity="0.06"/>
+<circle cx="3.5" cy="3.5" r="3.5" transform="matrix(-1 0 0 1 171 662)" fill="white" fill-opacity="0.06"/>
+<circle cx="3.5" cy="3.5" r="3.5" transform="matrix(-1 0 0 1 12 423)" fill="white" fill-opacity="0.06"/>
+<circle cx="3.5" cy="3.5" r="3.5" transform="matrix(-1 0 0 1 198 322)" fill="white" fill-opacity="0.06"/>
+<circle cx="3.5" cy="3.5" r="3.5" transform="matrix(-1 0 0 1 163 78)" fill="white" fill-opacity="0.06"/>
+<circle cx="3.5" cy="3.5" r="3.5" transform="matrix(-1 0 0 1 62 136)" fill="white" fill-opacity="0.06"/>
+<g filter="url(#filter1_f_1253_47738)">
+<circle cx="74" cy="74" r="74" transform="matrix(-1 0 0 1 324 -85)" fill="white" fill-opacity="0.06"/>
+</g>
+<path d="M75.874 717.512C111.119 730.246 287.43 736.695 293 703C150 697.5 93.8451 683.754 74.8482 682.477C55.8513 681.2 -2.05811 675 -2.05848 730.173C12.1591 713.921 40.6292 704.778 75.874 717.512Z" fill="white" fill-opacity="0.06"/>
+</g>
+<defs>
+<filter id="filter1_f_1253_47738" x="146" y="-115" width="208" height="208" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="15" result="effect1_foregroundBlur_1253_47738"/>
+</filter>
+<linearGradient id="paint0_linear_1253_47738" x1="267.5" y1="8" x2="68.148" y2="707.777" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4895DE"/>
+<stop offset="0.739102" stop-color="#7429A7"/>
+<stop offset="1" stop-color="#1E3AB2"/>
+</linearGradient>
+<clipPath id="clip0_1253_47738">
+<rect width="280" height="698" fill="white"/>
+</clipPath>
+</defs>
+</svg>

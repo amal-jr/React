@@ -1,0 +1,12 @@
+services:
+  edc-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: edc-frontend:latest
+    container_name: edc-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped

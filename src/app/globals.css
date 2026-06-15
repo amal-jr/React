@@ -1,0 +1,196 @@
+@import "tailwindcss";
+@custom-variant dark (&:is(.dark *));
+:root {
+  --background: #E6ECF2;
+  --foreground: #151719;
+
+  /* Semantic Design Tokens */
+  --color-bg-page: #E6ECF2;
+  --color-bg-card: #FFFFFF;
+  --color-bg-muted: #F8FAFC;
+
+  --color-text-primary: #364153; /* Text-Colour-3 */
+  --color-text-header: #242A35;  /* Text-Colour-2 */
+  --color-text-secondary: #747474; /* Gray-1 */
+  --color-text-muted: #909090;     /* Gray-2 */
+
+  --color-border-primary: #F0F0F0;
+
+  --color-brand-primary: #348DE1;
+  --color-brand-light: #B1BFE8;
+  --color-brand-dark: #143656;
+
+  --color-success: #13B268;
+  --color-warning: #F59E0B;
+  --color-error: #E65D53;
+
+  /* Grey shades specifically from dashboard */
+  --color-gray-1: #747474;
+  --color-gray-2: #909090;
+  --color-gray-3: #B9B9B9;
+  --color-gray-4: #DEDEDE;
+  --color-gray-5: #F0F0F0;
+
+  /* Specific Opacity Tokens for Dashboard */
+  --bg-70-white: rgba(255, 255, 255, 0.70);
+  --bg-40-white: rgba(255, 255, 255, 0.40);
+  --bg-sidebar-main: rgba(255, 255, 255, 0.40);
+  --bg-15-green: rgba(19, 178, 104, 0.15);
+  --bg-8-green: rgba(19, 178, 104, 0.08);
+  --bg-12-red: rgba(230, 93, 83, 0.12);
+
+  /* Sidebar Tokens */
+  --color-sidebar-start: #34435A;
+  --color-sidebar-end: #04060A;
+  --color-sidebar-border: #48556A;
+  --color-sidebar-text: #DEDEDE;
+  --color-sidebar-muted: #B9B9B9;
+
+  /* Shadows */
+  --shadow-card: 0px 15px 50px -12px rgba(0, 0, 0, 0.15);
+  --shadow-pill: 0px 8px 10px -6px rgba(0, 0, 0, 0.10);
+  --shadow-dashboard: 0px 12px 16px rgba(54, 65, 83, 0.10);
+  --shadow-blue: 0px 12px 30px rgba(52, 141, 225, 0.40);
+  /* Dashboard Pills */
+  --color-bg-pill: #F1F5F9;
+  --color-border-pill: #E2E8F0;
+  --color-text-pill: #94A3B8;
+
+  /* Accordion Settings (Light Mode) */
+  --bg-accordion: rgba(255, 255, 255, 0.85);
+  --shadow-accordion: 0px 12px 16px rgba(54, 65, 83, 0.10);
+  --color-accordion-border: #F0F0F0;
+  --bg-table-header: transparent;
+}
+
+/* ─── Dark Theme ──────────────────────────────────────────────── */
+.dark {
+  --background: #050713;
+  --foreground: #FFFFFF;
+
+  /* Semantic Design Tokens */
+  --color-bg-page: #050713;
+  --color-bg-card: #0A0E1B;
+  --color-bg-muted: #101624;
+
+  --color-text-primary: #FFFFFF;
+  --color-text-header: #FFFFFF;
+  --color-text-secondary: #D1D5DB;
+  --color-text-muted: #9CA3AF;
+
+  --color-border-primary: rgba(255, 255, 255, 0.05);
+
+  --color-brand-primary: #348DE1;
+  --color-brand-light: #60A5FA;
+  --color-brand-dark: #1E3A8A;
+
+  /* Status — Keep active and visible */
+  --color-success: #13B268;
+  --color-warning: #EC8953;
+  --color-error: #E65D53;
+
+  /* Specific Grey shades for Dark Mode */
+  --color-gray-1: #D1D5DB;
+  --color-gray-2: #9CA3AF;
+  --color-gray-3: #6B7280;
+
+  /* Opacity Tokens - Properly set for Dark Mode (Dark Surfacing) */
+  --bg-70-white: rgba(10, 14, 27, 0.70);
+  --bg-40-white: rgba(10, 14, 27, 0.40);
+  --bg-sidebar-main: rgba(10, 14, 27, 0.40);
+  --bg-15-green: rgba(19, 178, 104, 0.15);
+  --bg-12-red: rgba(230, 93, 83, 0.12);
+
+  /* Shadows — Adjusted for Dark Mode depth */
+  --shadow-dashboard: 0px 12px 16px rgba(0, 0, 0, 0.60);
+  /* Dashboard Pills */
+  --color-bg-pill: rgba(30, 41, 59, 0.5);
+  --color-border-pill: #334155;
+  --color-text-pill: #94A3B8;
+
+  /* Accordion Settings (Dark Mode) */
+  --bg-accordion: rgba(18, 22, 32, 0.85);
+  --shadow-accordion: 0px 12px 30px rgba(0, 0, 0, 0.50);
+  --color-accordion-border: rgba(255, 255, 255, 0.05);
+  --bg-table-header: #121620;
+
+  /* Custom Gradients */
+  --gradient-active: linear-gradient(90deg, #348DE1 0%, #2563EB 100%);
+}
+
+@theme {
+  --color-bg-page: var(--color-bg-page);
+  --color-bg-card: var(--color-bg-card);
+  --color-bg-muted: var(--color-bg-muted);
+
+  --color-text-primary: var(--color-text-primary);
+  --color-text-header: var(--color-text-header);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-muted: var(--color-text-muted);
+
+  --color-border-primary: var(--color-border-primary);
+
+  --color-brand-primary: var(--color-brand-primary);
+  --color-brand-light: var(--color-brand-light);
+  --color-brand-dark: var(--color-brand-dark);
+
+  --color-success: var(--color-success);
+  --color-warning: var(--color-warning);
+  --color-error: var(--color-error);
+
+  --color-gray-1: var(--color-gray-1);
+  --color-gray-2: var(--color-gray-2);
+  --color-gray-3: var(--color-gray-3);
+  --color-gray-4: var(--color-gray-4);
+  --color-gray-5: var(--color-gray-5);
+
+  --color-bg-70-white: var(--bg-70-white);
+  --color-bg-40-white: var(--bg-40-white);
+  --color-sidebar-main: var(--bg-sidebar-main);
+  --color-bg-15-green: var(--bg-15-green);
+  --color-bg-8-green: var(--bg-8-green);
+  --color-bg-12-red: var(--bg-12-red);
+
+  --color-sidebar-start: var(--color-sidebar-start);
+  --color-sidebar-end: var(--color-sidebar-end);
+  --color-sidebar-border: var(--color-sidebar-border);
+  --color-sidebar-text: var(--color-sidebar-text);
+  --color-sidebar-muted: var(--color-sidebar-muted);
+
+  --shadow-card: var(--shadow-card);
+  --shadow-dashboard: var(--shadow-dashboard);
+  --shadow-blue: var(--shadow-blue);
+
+  --color-bg-pill: var(--color-bg-pill);
+  --color-border-pill: var(--color-border-pill);
+  --color-text-pill: var(--color-text-pill);
+
+  --color-bg-accordion: var(--bg-accordion);
+  --shadow-accordion: var(--shadow-accordion);
+  --color-accordion-border: var(--color-accordion-border);
+  --color-bg-table-header: var(--bg-table-header);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-public-sans {
+  font-family: var(--font-public-sans), sans-serif;
+}
+
+/* Hide scrollbar but keep functionality */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
